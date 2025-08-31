@@ -1,0 +1,70 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family:poppins;
+    text-decoration:none;
+
+}
+body{
+    min-height: 50vh;
+	width: 100%;
+	background-image: linear-gradient(rgba(10, 9, 30, 0.7),rgba(4, 9, 30, 0.7)), url(whitefieldcoverimg.webp);
+	background-position:center;
+	background-size: cover;
+	position: relative;
+    margin:8%;
+    margin-left: 35%;
+    margin-top: 13%;
+    background-color:white ;
+    
+
+
+}
+div.login-form{
+    width: 450px;
+    background-color: white;
+    box-shadow:0px 5px 10px black;
+}
+div.login-form h2{
+    text-align: center;
+    background-color: aqua;
+    padding: 12px 0px;
+    color: white;
+}
+div.login-form form{
+    padding: 30px 60px;
+}
+div.login-form div.input-field{
+    display: flex;
+    flex-direction: row;
+    margin: 10px 0px;
+}
+div.login-form div.input-field i{
+    color: darkslategray;
+    padding: 10px 14px;
+    background-color: rgb(239, 239, 239);
+    margin-right: 4px;
+}
+div.login-form div.input-field input{
+background-color: rgb(239, 239, 239);
+padding: 10px;
+border: none;
+width: 100%;
+padding-left: 15px;
+}
+div.login-form form button{
+    width:100%;
+    background-color: aqua;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    margin: 15px 0; 
+    transition: 0.4s;
+}
+div.login-form form button:hover{
+    background-color: blue;
+}
